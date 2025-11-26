@@ -1,0 +1,7 @@
+torch>=2.0
+torchvision
+tqdm
+pyyaml
+numpy
+opencv-python
+scikit-learn
